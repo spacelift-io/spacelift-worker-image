@@ -17,6 +17,16 @@ terraform {
       source  = "hashicorp/tls"
       version = "= 4.4.2"
     }
+    # Used only inside the workerpool module (autoscaler); pinned here because
+    # root constraints apply to the whole module tree.
+    local = {
+      source  = "hashicorp/local"
+      version = "= 2.9.1"
+    }
+    null = {
+      source  = "hashicorp/null"
+      version = "= 3.3.2"
+    }
   }
 }
 
