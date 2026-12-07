@@ -48,9 +48,9 @@ jobs:
           echo "PKR_VAR_suffix=$(date +%s)-$(cat /dev/urandom | tr -dc 'a-z0-9' | head -c 8)" >> $GITHUB_ENV
 
       - name: Setup packer
-        uses: hashicorp/setup-packer@main
+        uses: hashicorp/setup-packer@fa751a021504237596a6075c39a86e990d17b6d9 # main as of 2026-11-30 (hashicorp/setup-packer#209); pinned for INC-435
         with:
-          version: latest
+          version: 1.16.3
 
       - name: Initialize Packer
         run: packer init ${{ matrix.cloud }}.pkr.hcl

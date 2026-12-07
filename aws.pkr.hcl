@@ -1,8 +1,10 @@
 packer {
   required_plugins {
+    # Exact pin (INC-435): HashiCorp release credentials were stolen on 2026-12-05.
+    # Only move to a newer release after checking its tag, changelog and announcement.
     amazon = {
       source  = "github.com/hashicorp/amazon"
-      version = "~> 1"
+      version = "= 1.8.4"
     }
 
     amazon-ami-management = {

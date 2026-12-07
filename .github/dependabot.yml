@@ -4,6 +4,10 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+    # INC-435: HashiCorp release credentials were stolen on 2026-12-05. hashicorp/*
+    # actions are pinned to a commit; bump them by hand after checking the change.
+    ignore:
+      - dependency-name: "hashicorp/*"
     groups:
       github-actions:
         patterns:
