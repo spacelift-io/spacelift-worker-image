@@ -177,6 +177,7 @@ jobs:
   publish:
     name: Promote the image to 'latest'
     needs: [build, test]
+    if: ${{ github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     permissions:
       id-token: write

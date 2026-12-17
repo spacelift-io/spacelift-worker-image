@@ -164,7 +164,7 @@ jobs:
     needs: [build, test]
     # Publish once the build succeeded and the test passed. arm64 has no x86_64
     # test pool, so it is waved through explicitly;
-    if: ${{ always() && needs.build.result == 'success' && (needs.test.result == 'success' || inputs.arch == 'arm64') }}
+    if: ${{ always() && needs.build.result == 'success' && (needs.test.result == 'success' || inputs.arch == 'arm64') && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     env:
       ARCH: ${{ inputs.arch }}
