@@ -149,7 +149,7 @@ jobs:
           [ "$lt_ami" = "$NEW_AMI" ] || { echo "ASG launch template is NOT on the new AMI" >&2; exit 1; }
 
       - name: Cycle the worker onto the new AMI (ASG instance refresh)
-        uses: spacelift-io/public-shared-actions/actions/refresh-workerpool-asg@main
+        uses: spacelift-io/public-shared-actions/actions/refresh-workerpool-asg@326ab1f0ca4f0b47e452c09939b25cee65ff07cc # main
         with:
           asg_name: ${{ steps.asg.outputs.asg_name }}
           aws_region: ${{ env.TEST_REGION }}
