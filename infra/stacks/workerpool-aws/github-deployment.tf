@@ -4,7 +4,7 @@ module "github-deployment" {
   role_name  = "github-deployment-spacelift-worker-image-workerpool"
   repository = "spacelift-worker-image"
 
-  refs = ["ref:refs/heads/main", "pull_request", "ref:refs/heads/wojciechp/*"]
+  refs = ["ref:refs/heads/main"]
 
   policy_document = jsonencode({
     Version = "2012-10-17"
