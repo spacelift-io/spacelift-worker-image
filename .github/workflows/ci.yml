@@ -23,7 +23,6 @@ jobs:
       PKR_VAR_encrypt_boot: false
       # GCP
       PKR_VAR_project_id: spacelift-workers
-      PKR_VAR_credentials_json: ${{ secrets.GCP_CREDENTIALS_JSON }}
       PKR_VAR_image_base_name: spacelift-worker
       PKR_VAR_image_family: spacelift-worker
       # Azure
